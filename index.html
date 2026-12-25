@@ -198,11 +198,35 @@
     .restaurantji-badge img{width:100px;height:auto;display:block}
     @media(max-width:760px){.hero{padding-top:55px;padding-bottom:58px}.hero-art{min-height:300px}.restaurantji-badge a{flex-direction:column;gap:7px;text-align:center}}
 
+  
+    /* Replace the abstract 786 artwork with real coffee photography */
+    .hero-art{
+      background-image:linear-gradient(180deg,#24180d12,#24180d45),url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85');
+      background-size:cover;
+      background-position:center;
+      border-radius:8px;
+      min-height:435px;
+    }
+    .hero-art:after{content:none;display:none}
+    .hero-art:before{border:1px solid #ffffff70;border-radius:8px;width:auto;height:auto;inset:16px;left:16px;top:16px}
+    .about-visual{
+      background-image:linear-gradient(180deg,#24180d08,#24180d66),url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&q=85');
+      background-size:cover;background-position:center;border-radius:8px;
+    }
+    .about-visual:after{content:"Coffee, made with care.";font-family:'Playfair Display',serif;color:#fff;text-shadow:0 2px 15px #20150e}
+    @media(max-width:760px){.hero-art{min-height:300px}}
+</style>
+
+    .restaurantji-header-badge{display:inline-flex;align-items:center;gap:9px;margin-left:18px;padding:6px 11px;border:1px solid #d6ad6577;border-radius:5px;background:#222923;color:#e6c77f;font-size:11px;font-weight:700;white-space:nowrap}
+    .restaurantji-header-badge img{display:block;width:38px;height:38px;object-fit:contain}
+    @media(max-width:760px){header.wrap{height:auto;min-height:74px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;gap:8px}.restaurantji-header-badge{margin-left:0;order:3;padding:4px 8px;font-size:10px}.restaurantji-header-badge img{width:30px;height:30px}header nav{margin-left:auto}}
+
   </style>
 </head>
 <body>
   <header class="wrap">
     <a class="brand" href="#">Cafe <span>786</span></a>
+    <a class="restaurantji-header-badge" href="https://www.restaurantji.co.uk/greater-london/london/cafe-786-/" target="_blank" rel="noopener"><img src="https://cdn6.localdatacdn.com/badges/restaurantji/index_200.png" alt="Restaurantji Recommended"><span>Recommended on Restaurantji</span></a>
     <nav aria-label="Main navigation"><a href="#menu">Menu</a><a href="#about">Our cafe</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a><a class="nav-cta" href="tel:+442088105786">Call us</a></nav>
   </header>
   <main>
@@ -236,20 +260,3 @@
   <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
-    /* Replace the abstract 786 artwork with real coffee photography */
-    .hero-art{
-      background-image:linear-gradient(180deg,#24180d12,#24180d45),url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85');
-      background-size:cover;
-      background-position:center;
-      border-radius:8px;
-      min-height:435px;
-    }
-    .hero-art:after{content:none;display:none}
-    .hero-art:before{border:1px solid #ffffff70;border-radius:8px;width:auto;height:auto;inset:16px;left:16px;top:16px}
-    .about-visual{
-      background-image:linear-gradient(180deg,#24180d08,#24180d66),url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&q=85');
-      background-size:cover;background-position:center;border-radius:8px;
-    }
-    .about-visual:after{content:"Coffee, made with care.";font-family:'Playfair Display',serif;color:#fff;text-shadow:0 2px 15px #20150e}
-    @media(max-width:760px){.hero-art{min-height:300px}}
-</style>
